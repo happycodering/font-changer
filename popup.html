@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <body style="width:240px; padding:10px; font-family:sans-serif">
+    <label style="display:block; margin-bottom:8px">
+      <input type="checkbox" id="enabled"> Enabled
+    </label>
+
+    <label>Bundled fonts<br>
+      <select id="list" style="width:100%"></select>
+    </label>
+
+    <label style="display:block; margin-top:8px">Or a system font name<br>
+      <input id="custom" style="width:100%; box-sizing:border-box" placeholder="e.g. DejaVu Serif">
+    </label>
+
+    <button id="save" style="margin-top:8px">Apply</button>
+    <div id="current" style="margin-top:8px; font-size:12px; color:#666"></div>
+    <script src="fonts.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

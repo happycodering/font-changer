@@ -1,0 +1,122 @@
+const BUNDLED_FONTS = [
+  {
+    "family": "DyslexicLogicFont",
+    "file": "DyslexicLogicFont.ttf",
+    "weight": "500",
+    "style": "normal"
+  },
+  {
+    "family": "DyslexicLogicFont",
+    "file": "DyslexicLogicFontBOLD.ttf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "Lexie Readable",
+    "file": "LexieReadable-Bold.ttf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "Lexie Readable",
+    "file": "LexieReadable-Regular.ttf",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "OpenDyslexic",
+    "file": "OpenDyslexic-Bold.otf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "OpenDyslexic",
+    "file": "OpenDyslexic-BoldItalic.otf",
+    "weight": "700",
+    "style": "italic"
+  },
+  {
+    "family": "OpenDyslexic",
+    "file": "OpenDyslexic-Italic.otf",
+    "weight": "400",
+    "style": "italic"
+  },
+  {
+    "family": "OpenDyslexic",
+    "file": "OpenDyslexic-Regular.otf",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "OpenDyslexicAlta",
+    "file": "OpenDyslexicAlta-Bold.otf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "OpenDyslexicAlta",
+    "file": "OpenDyslexicAlta-BoldItalic.otf",
+    "weight": "700",
+    "style": "italic"
+  },
+  {
+    "family": "OpenDyslexicAlta",
+    "file": "OpenDyslexicAlta-Italic.otf",
+    "weight": "400",
+    "style": "italic"
+  },
+  {
+    "family": "OpenDyslexicAlta",
+    "file": "OpenDyslexicAlta-Regular.otf",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "Sylexiad Sans Medium",
+    "file": "SylexiadSansMedium-BItalic.ttf",
+    "weight": "700",
+    "style": "italic"
+  },
+  {
+    "family": "Sylexiad Sans Medium",
+    "file": "SylexiadSansMedium-Bold.ttf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "Sylexiad Sans Medium",
+    "file": "SylexiadSansMedium-Italic.ttf",
+    "weight": "400",
+    "style": "italic"
+  },
+  {
+    "family": "Sylexiad Sans Medium",
+    "file": "SylexiadSansMedium.ttf",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "Sylexiad Sans Spaced Med",
+    "file": "SylexiadSansSpacedMed-BIta.ttf",
+    "weight": "700",
+    "style": "italic"
+  },
+  {
+    "family": "Sylexiad Sans Spaced Med",
+    "file": "SylexiadSansSpacedMed-Bold.ttf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "Sylexiad Sans Spaced Med",
+    "file": "SylexiadSansSpacedMed-Ita.ttf",
+    "weight": "400",
+    "style": "italic"
+  },
+  {
+    "family": "Sylexiad Sans Spaced Med",
+    "file": "SylexiadSansSpacedMed.ttf",
+    "weight": "400",
+    "style": "normal"
+  }
+];
