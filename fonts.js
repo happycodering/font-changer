@@ -18,7 +18,7 @@ const BUNDLED_FONTS = [
     "style": "normal"
   },
   {
-    "family": "DyslexicLogicFontBOLD",
+    "family": "DyslexicLogicFont",
     "file": "DyslexicLogicFontBOLD.ttf",
     "weight": "700",
     "style": "normal"
