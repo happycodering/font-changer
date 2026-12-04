@@ -1,12 +1,24 @@
 const BUNDLED_FONTS = [
   {
+    "family": "Comic Sans MS",
+    "file": "Comic.TTF",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "Comic Sans MS",
+    "file": "Comicbd.TTF",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
     "family": "DyslexicLogicFont",
     "file": "DyslexicLogicFont.ttf",
     "weight": "500",
     "style": "normal"
   },
   {
-    "family": "DyslexicLogicFont",
+    "family": "DyslexicLogicFontBOLD",
     "file": "DyslexicLogicFontBOLD.ttf",
     "weight": "700",
     "style": "normal"
