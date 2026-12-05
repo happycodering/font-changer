@@ -130,5 +130,29 @@ const BUNDLED_FONTS = [
     "file": "SylexiadSansSpacedMed.ttf",
     "weight": "400",
     "style": "normal"
+  },
+  {
+    "family": "Verdana",
+    "file": "Verdana.TTF",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "Verdana",
+    "file": "Verdanab.TTF",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "Verdana",
+    "file": "Verdanai.TTF",
+    "weight": "400",
+    "style": "italic"
+  },
+  {
+    "family": "Verdana",
+    "file": "Verdanaz.TTF",
+    "weight": "700",
+    "style": "italic"
   }
 ];
