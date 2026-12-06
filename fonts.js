@@ -13,14 +13,14 @@ const BUNDLED_FONTS = [
   },
   {
     "family": "DyslexicLogicFont",
-    "file": "DyslexicLogicFont.ttf",
-    "weight": "500",
+    "file": "DyslexicLogicFont-Bold.ttf",
+    "weight": "700",
     "style": "normal"
   },
   {
     "family": "DyslexicLogicFont",
-    "file": "DyslexicLogicFontBOLD.ttf",
-    "weight": "700",
+    "file": "DyslexicLogicFont.ttf",
+    "weight": "400",
     "style": "normal"
   },
   {
