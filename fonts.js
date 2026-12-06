@@ -24,6 +24,66 @@ const BUNDLED_FONTS = [
     "style": "normal"
   },
   {
+    "family": "Lexend",
+    "file": "Lexend-Black.ttf",
+    "weight": "900",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-Bold.ttf",
+    "weight": "700",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-ExtraBold.ttf",
+    "weight": "800",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-ExtraLight.ttf",
+    "weight": "200",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-Light.ttf",
+    "weight": "300",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-Medium.ttf",
+    "weight": "500",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-Regular.ttf",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-SemiBold.ttf",
+    "weight": "600",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-Thin.ttf",
+    "weight": "200",
+    "style": "normal"
+  },
+  {
+    "family": "Lexend",
+    "file": "Lexend-VariableFont_wght.ttf",
+    "weight": "400",
+    "style": "normal"
+  },
+  {
     "family": "Lexie Readable",
     "file": "LexieReadable-Bold.ttf",
     "weight": "700",
